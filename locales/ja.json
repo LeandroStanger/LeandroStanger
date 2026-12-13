@@ -86,14 +86,18 @@
             "title": "コンピュータ工学学士",
             "institution": "Unopar",
             "progress": {
-              "completed": 19,
+              "completed": 20,
               "total": 53,
               "label": "{completed}/{total} 科目修了",
-              "semesterText": "第4学期 — 進行中"
+              "semesterText": "第5学期 — 準備中"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "Unoparで学ぶ"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "Unoparで学ぶ",
+              "code": "135742",
+              "codeLabel": "大学院コード:",
+              "copy": "コードをコピー",
+              "copied": "コードをコピーしました"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "修了"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "認定資格",
+        "items": [
+          {
+            "title": "工学のための経営、イノベーション、テクノロジー推進者",
+            "issuer": "Unopar発行",
+            "hours": "学習時間：240時間",
+            "period": "2025/02/03～2025/05/23",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "証明書を見る"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "データベース",
         "ferramentas": "ツール",
-        "so": "オペレーティングシステム"
+        "so": "オペレーティングシステム",
+        "design": "デザイン"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "フィード更新",
       "subtitle": "最新ニュースと投稿",
       "items": [
+        {
+          "title": "バージョン V2.13：Unopar 紹介と新しい認定資格",
+          "text": "Unopar 紹介ボタンを更新し、コード 135742 を専用のボックスに表示してコピーできるようにしました。第5学期は黄色のバッジで「準備中」と表示されます。また、Unopar が発行した「工学のための経営、イノベーション、テクノロジー推進者」認定（240時間）を含む認定資格セクションを追加し、職務経験セクションの幅も修正しました。",
+          "date": "公開日: 2026年12月13日"
+        },
         {
           "title": "バージョン V2.12：重複のないカルーセルと WebP 画像",
           "text": "技術のカルーセルでアイコンが重複しなくなり、すべての項目が表示範囲に収まる場合は停止します。ツールに GridCraft と WordCraft を追加しました。サイト内の PNG/JPG 画像を WebP に変換して参照先を更新し、画像全体の容量を約 56.5 MB から 11.1 MB に削減しました。",

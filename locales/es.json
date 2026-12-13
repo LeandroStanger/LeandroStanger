@@ -86,14 +86,18 @@
             "title": "Grado en Ingeniería en Computación",
             "institution": "Unopar",
             "progress": {
-              "completed": 17,
+              "completed": 20,
               "total": 53,
               "label": "{completed} de {total} materias completadas",
-              "semesterText": "4º Semestre — En curso"
+              "semesterText": "5º Semestre — Próximamente"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "Estudia también en Unopar"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "Estudia también en Unopar",
+              "code": "135742",
+              "codeLabel": "Código para posgrado:",
+              "copy": "Copiar código",
+              "copied": "Código copiado"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "Completado"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "Certificaciones",
+        "items": [
+          {
+            "title": "Promotor de Gestión, Innovación y Tecnología para Ingeniería",
+            "issuer": "Emitido por Unopar",
+            "hours": "Carga horaria: 240 horas",
+            "period": "03/02/2025 al 23/05/2025",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "Ver certificado"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "Base de Datos",
         "ferramentas": "Herramientas",
-        "so": "Sistema Operativo"
+        "so": "Sistema Operativo",
+        "design": "Diseño"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "Feed de Actualizaciones",
       "subtitle": "Últimas noticias y publicaciones",
       "items": [
+        {
+          "title": "Versión V2.13: referencias Unopar y nuevas certificaciones",
+          "text": "Actualizamos el botón de referencia de Unopar y añadimos el código 135742 en una caja propia con botón para copiar. El 5.º semestre ahora aparece como “Próximamente” con una insignia amarilla destacada. Creamos la sección Certificaciones con el certificado Promotor de Gestión, Innovación y Tecnología para Ingeniería, emitido por Unopar con una carga horaria de 240 horas, y corregimos el tamaño de la sección Experiencia Profesional.",
+          "date": "Publicado el: 13/12/2026"
+        },
         {
           "title": "Versión V2.12: carruseles sin duplicados e imágenes WebP",
           "text": "Los carruseles de tecnologías ya no repiten iconos y permanecen quietos cuando caben todos los elementos. Añadimos GridCraft y WordCraft a Herramientas. Convertimos las imágenes PNG/JPG del sitio a WebP, actualizamos las rutas y redujimos el tamaño total de las imágenes de aproximadamente 56,5 MB a 11,1 MB.",

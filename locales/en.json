@@ -86,14 +86,18 @@
             "title": "Bachelor's Degree in Computer Engineering",
             "institution": "Unopar",
             "progress": {
-              "completed": 19,
+              "completed": 20,
               "total": 53,
               "label": "{completed} of {total} subjects completed",
-              "semesterText": "4th Semester — In progress"
+              "semesterText": "5th Semester — Coming Soon"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "Study at Unopar too"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "Study at Unopar too",
+              "code": "135742",
+              "codeLabel": "Postgraduate code:",
+              "copy": "Copy code",
+              "copied": "Code copied"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "Completed"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "Certifications",
+        "items": [
+          {
+            "title": "Promoter of Management, Innovation and Technology for Engineering",
+            "issuer": "Issued by Unopar",
+            "hours": "Workload: 240 hours",
+            "period": "02/03/2025 to 05/23/2025",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "View certificate"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "Database",
         "ferramentas": "Tools",
-        "so": "Operating System"
+        "so": "Operating System",
+        "design": "Design"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "Feed Updates",
       "subtitle": "Latest news and posts",
       "items": [
+        {
+          "title": "Version V2.13: Unopar referrals and new certifications",
+          "text": "Updated the Unopar referral button and added code 135742 in a dedicated box with a copy button. The 5th semester is now shown as “Coming Soon” in a highlighted yellow badge. Added a Certifications section featuring the Management, Innovation and Technology Promoter for Engineering certificate, issued by Unopar with a 240-hour workload, and restored the full width of the Professional Experience section.",
+          "date": "Published on: 12/13/2026"
+        },
         {
           "title": "Version V2.12: duplicate-free carousels and WebP images",
           "text": "Technology carousels no longer repeat icons and stay still when all items fit. Added GridCraft and WordCraft to Tools. Converted the site's PNG/JPG images to WebP, updated their references, and reduced the total image size from about 56.5 MB to 11.1 MB.",

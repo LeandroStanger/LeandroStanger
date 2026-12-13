@@ -88,6 +88,11 @@ const MINIMAL_TRANSLATIONS = {
             "subtitle": "Últimas novidades",
             "items": [
                 {
+                    "title": "Versão V2.13: indicações Unopar e novas certificações",
+                    "text": "Atualizamos o botão de indicação da Unopar e adicionamos o código 135742 em uma caixa própria com botão de cópia. O 5º semestre agora aparece como “Em Breve” em destaque amarelo. Criamos a seção Certificações com o certificado Promotor de Gestão, Inovação e Tecnologia para Engenharia, emitido pela Unopar com carga horária de 240 horas, e corrigimos o tamanho da seção Experiência Profissional.",
+                    "date": "Publicado em: 13/12/2026"
+                },
+                {
                     "title": "Versão V2.12: carrosséis sem duplicações e imagens WebP",
                     "text": "Os carrosséis de tecnologias agora não repetem ícones e ficam parados quando todos os itens cabem. Adicionamos GridCraft e WordCraft à categoria Ferramentas. Convertemos as imagens PNG/JPG do site para WebP, atualizamos os caminhos e reduzimos o tamanho total das imagens de aproximadamente 56,5 MB para 11,1 MB.",
                     "date": "Publicado em: 11/11/2026"
@@ -263,7 +268,6 @@ function updateAd(adId, newIndex) {
     const state = adStates[adId];
     if (!state) return;
     const imgElement = document.getElementById(adId + '-img');
-    const linkElement = document.getElementById(adId + '-link');
     const progressElement = document.getElementById(adId + '-progress');
     const progressContainer = progressElement?.parentElement;
     const indicator = document.getElementById(adId + '-indicator');
@@ -276,10 +280,6 @@ function updateAd(adId, newIndex) {
     const total = state.images.length;
 
     state.currentIndex = newIndex;
-    const currentImage = state.images[newIndex];
-    if (linkElement) {
-        linkElement.href = getAdWhatsappLink(adId, currentImage);
-    }
 
     clearTimeout(state.swapTimer);
     if (state.progressFrame !== null) cancelAnimationFrame(state.progressFrame);
@@ -376,15 +376,11 @@ function setupAd(adId, imagesArray) {
     const state = initAdState(adId, imagesArray);
     const randomIndex = Math.floor(Math.random() * imagesArray.length);
     const imgElement = document.getElementById(adId + '-img');
-    const linkElement = document.getElementById(adId + '-link');
     if (imgElement) {
         imgElement.src = imagesArray[randomIndex].src;
         const imageNumber = imagesArray[randomIndex].src.match(/anuncio(\d+)\.webp$/)?.[1];
         imgElement.alt = `Anúncio ${imageNumber || randomIndex + 1}`;
         imgElement.style.opacity = '1';
-    }
-    if (linkElement) {
-        linkElement.href = getAdWhatsappLink(adId, imagesArray[randomIndex]);
     }
     state.currentIndex = randomIndex;
     updateAd(adId, randomIndex);
@@ -405,78 +401,31 @@ function setupAd(adId, imagesArray) {
 
 // ==================== CONTROLE DE VISIBILIDADE DOS ANÚNCIOS E ROTAÇÃO ====================
 const anuncio1Images = [
-    { src: 'img/anuncio/anuncio11.webp', subject: 'suporte técnico remoto' },
-    { src: 'img/anuncio/anuncio1.webp', subject: 'criação de site' },
-    { src: 'img/anuncio/anuncio2.webp', subject: 'formatação standard' },
-    { src: 'img/anuncio/anuncio3.webp', subject: 'formatação gamer' },
-    { src: 'img/anuncio/anuncio4.webp', subject: 'formatação pro' },
-    { src: 'img/anuncio/anuncio5.webp', subject: 'formatação premium' },
-    { src: 'img/anuncio/anuncio13.webp', subject: 'otimização e melhoria de desempenho do computador' },
-    { src: 'img/anuncio/anuncio15.webp', subject: 'reparação e manutenção do sistema' },
-    { src: 'img/anuncio/anuncio17.webp', subject: 'configuração de serviços de e-mail' },
-    { src: 'img/anuncio/anuncio19.webp', subject: 'instalação de antivírus Kaspersky' },
-    { src: 'img/anuncio/anuncio21.webp', subject: 'instalação de placa de vídeo' },
-    { src: 'img/anuncio/anuncio23.webp', subject: 'instalação de HD, SSD ou NVMe' },
-    { src: 'img/anuncio/anuncio27.webp', subject: 'formatação Linux Desktop Standard e Standard Plus' }
+    { src: 'img/anuncio/anuncio1.webp' }
 ];
-
-const anuncio2Images = [
-    { src: 'img/anuncio/anuncio6.webp', subject: 'formatação enterprise' },
-    { src: 'img/anuncio/anuncio7.webp', subject: 'formatação educacional' },
-    { src: 'img/anuncio/anuncio8.webp', subject: 'formatação GO' },
-    { src: 'img/anuncio/anuncio9.webp', subject: 'recuperação de dados' },
-    { src: 'img/anuncio/anuncio10.webp', subject: 'limpeza e manutenção preventiva do computador' },
-    { src: 'img/anuncio/anuncio12.webp', subject: 'aulas particulares de informática' },
-    { src: 'img/anuncio/anuncio14.webp', subject: 'remoção de vírus e malwares' },
-    { src: 'img/anuncio/anuncio16.webp', subject: 'instalação de softwares' },
-    { src: 'img/anuncio/anuncio18.webp', subject: 'instalação e ativação do Microsoft Office' },
-    { src: 'img/anuncio/anuncio20.webp', subject: 'instalação e configuração de impressora' },
-    { src: 'img/anuncio/anuncio22.webp', subject: 'instalação de memória RAM' },
-    { src: 'img/anuncio/anuncio24.webp', subject: 'troca de tela de notebook' },
-    { src: 'img/anuncio/anuncio26.webp', subject: 'formatação Windows Standard e Standard Plus com pacote de jogos' }
-];
-
-function getAdWhatsappLink(adId, ad) {
-    const adNumber = adId.replace('anuncio', '');
-    const imageNumberMatch = ad.src.match(/anuncio(\d+)\.webp$/);
-    if (!imageNumberMatch) {
-        throw new Error(`Caminho de imagem de anúncio inválido: ${ad.src}`);
-    }
-    const imageNumber = imageNumberMatch[1];
-    const message = `Olá! Vi o Anúncio ${adNumber} (imagem ${imageNumber}) no site e tenho interesse em ${ad.subject}. Meu nome é: `;
-    return `https://wa.me/5548996446508?text=${encodeURIComponent(message)}`;
-}
 
 let rotacaoTimeout1 = null;
-let rotacaoTimeout2 = null;
 
 function startAdRotation() {
     clearTimeout(rotacaoTimeout1);
-    clearTimeout(rotacaoTimeout2);
 
     if (AppState.currentLang !== 'pt') return;
 
     setupAd('anuncio1', anuncio1Images);
-    setupAd('anuncio2', anuncio2Images);
 }
 
 function toggleAdsVisibility() {
     const anuncio1 = document.getElementById('anuncio1');
-    const anuncio2 = document.getElementById('anuncio2');
     const isPortuguese = AppState.currentLang === 'pt';
 
     if (anuncio1) {
         anuncio1.style.display = isPortuguese ? 'block' : 'none';
-    }
-    if (anuncio2) {
-        anuncio2.style.display = isPortuguese ? 'block' : 'none';
     }
 
     if (isPortuguese) {
         startAdRotation();
     } else {
         clearTimeout(rotacaoTimeout1);
-        clearTimeout(rotacaoTimeout2);
         Object.keys(adStates).forEach(key => {
             if (adStates[key] && adStates[key].timer) {
                 clearTimeout(adStates[key].timer);
@@ -500,9 +449,7 @@ function updateAdsScrollVisibility() {
         const aboutSection = document.getElementById('sobre');
         const shouldShow = AppState.currentLang === 'pt' && aboutSection && window.scrollY >= aboutSection.offsetTop;
 
-        ['anuncio1', 'anuncio2'].forEach(adId => {
-            document.getElementById(adId)?.classList.toggle('is-visible', shouldShow);
-        });
+        document.getElementById('anuncio1')?.classList.toggle('is-visible', shouldShow);
 
         adsScrollFrame = null;
     });
@@ -690,6 +637,7 @@ const Renderer = {
         this._safeRender('Sobre', this.renderSobre);
         this._safeRender('Objetivo Áreas', this.renderObjetivoAreas);
         this._safeRender('Educação', this.renderEducacao);
+        this._safeRender('Certificações', this.renderCertificacoes);
         this._safeRender('Experiência', this.renderExperiencia);
         this._safeRender('Habilidades', this.renderHabilidades);
         this.initBrandCarousels();
@@ -924,6 +872,21 @@ const Renderer = {
                                 <span class="semester-badge">${progress.semesterText}</span>
                                 ${item.referral ? `<a href="${item.referral.link}" target="_blank" rel="noopener noreferrer" class="referral-link" aria-label="${item.referral.text}"><i class="fas fa-external-link-alt"></i> ${item.referral.text}</a>` : ''}
                             </div>` : ''}
+                            ${item.referral ? `
+                            <div class="referral-details">
+                                ${item.referral.code ? `
+                                <div class="referral-code">
+                                    <span class="referral-code-label">
+                                        <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                                        ${item.referral.codeLabel || 'Código para Pós-graduação:'}
+                                    </span>
+                                    <span class="referral-code-box" aria-label="${item.referral.code}">${item.referral.code}</span>
+                                    <button type="button" class="referral-copy-button" data-referral-code="${item.referral.code}" aria-label="${item.referral.copy || 'Copiar código'}">
+                                        <i class="fas fa-copy"></i>
+                                        <span>${item.referral.copy || 'Copiar código'}</span>
+                                    </button>
+                                </div>` : ''}
+                            </div>` : ''}
                         </div>
                     </div>
                 </div>
@@ -949,6 +912,72 @@ const Renderer = {
                 `;
             }
         }).join('');
+
+        if (!container._hasReferralCopyListener) {
+            container.addEventListener('click', async (event) => {
+                const button = event.target.closest('.referral-copy-button');
+                if (!button) return;
+
+                const code = button.dataset.referralCode;
+                if (!code) return;
+
+                try {
+                    if (navigator.clipboard && window.isSecureContext) {
+                        await navigator.clipboard.writeText(code);
+                    } else {
+                        const textArea = document.createElement('textarea');
+                        textArea.value = code;
+                        document.body.appendChild(textArea);
+                        textArea.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(textArea);
+                    }
+
+                    const originalHTML = button.innerHTML;
+                    const currentItem = items.find(item => item.referral && item.referral.code === code);
+                    const successText = currentItem?.referral?.copied || 'Código copiado';
+                    button.innerHTML = `<i class="fas fa-check"></i> ${successText}`;
+                    setTimeout(() => {
+                        button.innerHTML = originalHTML;
+                    }, 2000);
+                } catch (error) {
+                    console.error('Erro ao copiar código da indicação:', error);
+                }
+            });
+            container._hasReferralCopyListener = true;
+        }
+    },
+
+    renderCertificacoes() {
+        const container = document.getElementById('certificacoes-list');
+        if (!container) return;
+
+        const items = I18n.t('sections.curriculo.certificacoes.items');
+        if (!Array.isArray(items) || items.length === 0) {
+            container.innerHTML = '';
+            return;
+        }
+
+        container.innerHTML = items.map(item => `
+            <article class="certificacao-card">
+                <div class="certificacao-icon" aria-hidden="true">
+                    <i class="fas fa-award"></i>
+                </div>
+                <div class="certificacao-content">
+                    <h4 class="certificacao-title">${escapeHtml(item.title || '')}</h4>
+                    <p class="certificacao-issuer">${escapeHtml(item.issuer || '')}</p>
+                    <div class="certificacao-meta">
+                        <span><i class="fas fa-clock" aria-hidden="true"></i> ${escapeHtml(item.hours || '')}</span>
+                        <span><i class="fas fa-calendar-days" aria-hidden="true"></i> ${escapeHtml(item.period || '')}</span>
+                    </div>
+                </div>
+                ${item.link ? `
+                <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer" class="certificacao-link">
+                    <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                    <span>${escapeHtml(item.view || 'Ver certificado')}</span>
+                </a>` : ''}
+            </article>
+        `).join('');
     },
 
     renderExperiencia() {

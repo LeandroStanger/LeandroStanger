@@ -86,14 +86,18 @@
             "title": "Graduação em Engenharia de Computação",
             "institution": "Unopar",
             "progress": {
-              "completed": 19,
+              "completed": 20,
               "total": 53,
               "label": "{completed} de {total} disciplinas concluídas",
-              "semesterText": "4º Semestre — Em andamento"
+              "semesterText": "5º Semestre — Em Breve"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "Estude também na Unopar"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "Estude também na Unopar",
+              "code": "135742",
+              "codeLabel": "Código para Pós-graduação:",
+              "copy": "Copiar código",
+              "copied": "Código copiado"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "Concluído"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "Certificações",
+        "items": [
+          {
+            "title": "Promotor de Gestão, Inovação e Tecnologia para Engenharia",
+            "issuer": "Emitida pela Unopar",
+            "hours": "Carga horária: 240 horas",
+            "period": "03/02/2025 a 23/05/2025",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "Ver certificado"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "Banco de Dados",
         "ferramentas": "Ferramentas",
-        "so": "Sistema Operacional"
+        "so": "Sistema Operacional",
+        "design": "Design"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "Feed de Atualizações",
       "subtitle": "Últimas novidades e posts",
       "items": [
+        {
+          "title": "Versão V2.13: indicações Unopar e novas certificações",
+          "text": "Atualizamos o botão de indicação da Unopar e adicionamos o código 135742 em uma caixa própria com botão de cópia. O 5º semestre agora aparece como “Em Breve” em destaque amarelo. Criamos a seção Certificações com o certificado Promotor de Gestão, Inovação e Tecnologia para Engenharia, emitido pela Unopar com carga horária de 240 horas, e corrigimos o tamanho da seção Experiência Profissional.",
+          "date": "Publicado em: 13/12/2026"
+        },
         {
           "title": "Versão V2.12: carrosséis sem duplicações e imagens WebP",
           "text": "Os carrosséis de tecnologias agora não repetem ícones e ficam parados quando todos os itens cabem. Adicionamos GridCraft e WordCraft à categoria Ferramentas. Convertemos as imagens PNG/JPG do site para WebP, atualizamos os caminhos e reduzimos o tamanho total das imagens de aproximadamente 56,5 MB para 11,1 MB.",

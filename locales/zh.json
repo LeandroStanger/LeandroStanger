@@ -86,14 +86,18 @@
             "title": "计算机工程学士学位",
             "institution": "Unopar",
             "progress": {
-              "completed": 19,
+              "completed": 20,
               "total": 53,
               "label": "已完成 {completed}/{total} 门课程",
-              "semesterText": "第4学期 — 进行中"
+              "semesterText": "第5学期 — 即将开始"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "也可以在Unopar学习"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "也可以在Unopar学习",
+              "code": "135742",
+              "codeLabel": "研究生课程代码:",
+              "copy": "复制代码",
+              "copied": "代码已复制"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "已完成"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "认证",
+        "items": [
+          {
+            "title": "工程管理、创新与技术促进者",
+            "issuer": "由Unopar颁发",
+            "hours": "课时：240小时",
+            "period": "2025/02/03至2025/05/23",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "查看证书"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "数据库",
         "ferramentas": "工具",
-        "so": "操作系统"
+        "so": "操作系统",
+        "design": "设计"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "更新动态",
       "subtitle": "最新消息和帖子",
       "items": [
+        {
+          "title": "V2.13 版本：Unopar 推荐与新认证",
+          "text": "更新了 Unopar 推荐按钮，并在专用框中加入 135742 代码及复制按钮。第 5 学期现在以黄色徽章显示“即将开始”。新增认证版块，其中包含由 Unopar颁发、课时为 240 小时的工程管理、创新与技术促进者证书，并修正了工作经验版块的宽度。",
+          "date": "发布于：2026年12月13日"
+        },
         {
           "title": "V2.12 版本：不重复的轮播和 WebP 图片",
           "text": "技术轮播不再重复图标；所有项目都能放入显示区域时，轮播会保持静止。工具中新增了 GridCraft 和 WordCraft。网站的 PNG/JPG 图片已转换为 WebP，引用路径也已更新，图片总容量从约 56.5 MB 降至 11.1 MB。",

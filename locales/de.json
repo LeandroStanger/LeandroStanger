@@ -86,14 +86,18 @@
             "title": "Bachelor in Computertechnik",
             "institution": "Unopar",
             "progress": {
-              "completed": 19,
+              "completed": 20,
               "total": 53,
               "label": "{completed} von {total} Fächern abgeschlossen",
-              "semesterText": "4. Semester — In Bearbeitung"
+              "semesterText": "5. Semester — Demnächst"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "Studiere auch an der Unopar"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "Studiere auch an der Unopar",
+              "code": "135742",
+              "codeLabel": "Code für das Aufbaustudium:",
+              "copy": "Code kopieren",
+              "copied": "Code kopiert"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "Abgeschlossen"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "Zertifizierungen",
+        "items": [
+          {
+            "title": "Promotor für Management, Innovation und Technologie im Ingenieurwesen",
+            "issuer": "Ausgestellt von Unopar",
+            "hours": "Arbeitsaufwand: 240 Stunden",
+            "period": "03.02.2025 bis 23.05.2025",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "Zertifikat ansehen"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "Datenbank",
         "ferramentas": "Werkzeuge",
-        "so": "Betriebssystem"
+        "so": "Betriebssystem",
+        "design": "Design"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "Feed-Updates",
       "subtitle": "Neueste Nachrichten und Beiträge",
       "items": [
+        {
+          "title": "Version V2.13: Unopar-Empfehlung und neue Zertifizierungen",
+          "text": "Der Unopar-Empfehlungsbutton wurde mit dem Code 135742 in einer eigenen Box und einer Kopierschaltfläche aktualisiert. Das 5. Semester wird jetzt als „Demnächst“ auf einem gelben Hinweis angezeigt. Die Zertifizierungssektion enthält jetzt das von Unopar ausgestellte Zertifikat „Promotor für Management, Innovation und Technologie im Ingenieurwesen“ mit 240 Stunden Arbeitsaufwand. Außerdem wurde die Breite der Berufserfahrung korrigiert.",
+          "date": "Veröffentlicht am: 13.12.2026"
+        },
         {
           "title": "Version V2.12: Karussells ohne doppelte Symbole und WebP-Bilder",
           "text": "Technologie-Karussells wiederholen keine Symbole mehr und bleiben stehen, wenn alle Elemente in den Bereich passen. GridCraft und WordCraft wurden zu den Werkzeugen hinzugefügt. Die PNG/JPG-Bilder der Website wurden in WebP umgewandelt, die Verweise aktualisiert und die gesamte Bildgröße von etwa 56,5 MB auf 11,1 MB reduziert.",

@@ -86,14 +86,18 @@
             "title": "컴퓨터 공학 학사",
             "institution": "Unopar",
             "progress": {
-              "completed": 19,
+              "completed": 20,
               "total": 53,
               "label": "{completed}/{total} 과목 완료",
-              "semesterText": "제4학기 — 진행 중"
+              "semesterText": "제5학기 — 곧 시작"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "Unopar에서 공부하기"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "Unopar에서 공부하기",
+              "code": "135742",
+              "codeLabel": "대학원 코드:",
+              "copy": "코드 복사",
+              "copied": "코드 복사됨"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "완료"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "인증",
+        "items": [
+          {
+            "title": "공학 분야 경영, 혁신 및 기술 촉진자",
+            "issuer": "Unopar 발급",
+            "hours": "학습 시간: 240시간",
+            "period": "2025/02/03~2025/05/23",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "수료증 보기"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "데이터베이스",
         "ferramentas": "도구",
-        "so": "운영 체제"
+        "so": "운영 체제",
+        "design": "디자인"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "피드 업데이트",
       "subtitle": "최신 뉴스 및 게시물",
       "items": [
+        {
+          "title": "버전 V2.13: Unopar 추천 및 새 인증",
+          "text": "Unopar 추천 버튼을 업데이트하고 코드 135742를 복사 버튼이 있는 전용 박스에 표시했습니다. 제5학기는 노란색 강조 배지에 “곧 시작”으로 표시됩니다. Unopar에서 발급한 240시간의 “공학 분야 경영, 혁신 및 기술 촉진자” 인증을 포함한 인증 섹션을 추가했으며, 경력 섹션의 너비도 수정했습니다.",
+          "date": "게시일: 2026년 12월 13일"
+        },
         {
           "title": "버전 V2.12: 중복 없는 캐러셀 및 WebP 이미지",
           "text": "기술 캐러셀에서 아이콘이 반복되지 않으며, 모든 항목이 영역에 들어가면 움직이지 않습니다. 도구에 GridCraft와 WordCraft를 추가했습니다. 사이트의 PNG/JPG 이미지를 WebP로 변환하고 참조 경로를 업데이트하여 전체 이미지 용량을 약 56.5MB에서 11.1MB로 줄였습니다.",

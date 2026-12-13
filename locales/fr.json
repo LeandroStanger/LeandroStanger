@@ -86,14 +86,18 @@
             "title": "Licence en Génie Informatique",
             "institution": "Unopar",
             "progress": {
-              "completed": 19,
+              "completed": 20,
               "total": 53,
               "label": "{completed} matières sur {total} terminées",
-              "semesterText": "4ème Semestre — En cours"
+              "semesterText": "5ème Semestre — Bientôt"
             },
             "referral": {
-              "link": "http://www.portalpos.com.br/?utm_voceindica=135742",
-              "text": "Étudiez aussi à Unopar"
+              "link": "https://www.vcindica.com.br/c/leandr-34a740b549",
+              "text": "Étudiez aussi à Unopar",
+              "code": "135742",
+              "codeLabel": "Code pour les études supérieures:",
+              "copy": "Copier le code",
+              "copied": "Code copié"
             }
           },
           {
@@ -135,6 +139,19 @@
             "status": [
               "Terminé"
             ]
+          }
+        ]
+      },
+      "certificacoes": {
+        "title": "Certifications",
+        "items": [
+          {
+            "title": "Promoteur de gestion, innovation et technologie pour l'ingénierie",
+            "issuer": "Délivré par Unopar",
+            "hours": "Charge de travail : 240 heures",
+            "period": "Du 03/02/2025 au 23/05/2025",
+            "link": "https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A",
+            "view": "Voir le certificat"
           }
         ]
       },
@@ -351,7 +368,8 @@
         "devops": "DevOps",
         "databases": "Base de Données",
         "ferramentas": "Outils",
-        "so": "Système d'exploitation"
+        "so": "Système d'exploitation",
+        "design": "Design"
       }
     },
     "projetos": {
@@ -746,6 +764,11 @@
       "title": "Flux de mises à jour",
       "subtitle": "Dernières nouvelles et articles",
       "items": [
+        {
+          "title": "Version V2.13 : parrainage Unopar et nouvelles certifications",
+          "text": "Le bouton de parrainage Unopar a été mis à jour avec le code 135742 dans une zone dédiée et un bouton de copie. Le 5e semestre apparaît maintenant comme « Bientôt » dans un badge jaune. Une section Certifications a été ajoutée avec le certificat Promoteur de gestion, innovation et technologie pour l’ingénierie, délivré par Unopar avec 240 heures de formation, et la largeur de l’expérience professionnelle a été corrigée.",
+          "date": "Publié le : 13/12/2026"
+        },
         {
           "title": "Version V2.12 : carrousels sans doublons et images WebP",
           "text": "Les carrousels technologiques ne répètent plus les icônes et restent immobiles lorsque tous les éléments tiennent dans la zone. GridCraft et WordCraft ont été ajoutés aux outils. Les images PNG/JPG du site ont été converties en WebP, leurs références mises à jour et leur poids total réduit d’environ 56,5 Mo à 11,1 Mo.",
