@@ -765,6 +765,11 @@
       "subtitle": "Latest news and posts",
       "items": [
         {
+          "title": "Version V2.14: detailed certification in the resume",
+          "text": "The Certifications section now fully describes the Management, Innovation and Technology Promoter for Engineering certificate. The generated resume includes the issuer, period and 240-hour workload, as well as the link to the official certificate.",
+          "date": "Published on: 12/13/2026"
+        },
+        {
           "title": "Version V2.13: Unopar referrals and new certifications",
           "text": "Updated the Unopar referral button and added code 135742 in a dedicated box with a copy button. The 5th semester is now shown as “Coming Soon” in a highlighted yellow badge. Added a Certifications section featuring the Management, Innovation and Technology Promoter for Engineering certificate, issued by Unopar with a 240-hour workload, and restored the full width of the Professional Experience section.",
           "date": "Published on: 12/13/2026"

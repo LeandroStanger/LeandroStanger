@@ -88,6 +88,11 @@ const MINIMAL_TRANSLATIONS = {
             "subtitle": "Últimas novidades",
             "items": [
                 {
+                    "title": "Versão V2.14: certificação detalhada no currículo",
+                    "text": "A seção Certificações agora informa de forma completa a certificação Promotor de Gestão, Inovação e Tecnologia para Engenharia. O currículo gerado inclui emitente, período e carga horária de 240 horas, além do link para o certificado oficial.",
+                    "date": "Publicado em: 13/12/2026"
+                },
+                {
                     "title": "Versão V2.13: indicações Unopar e novas certificações",
                     "text": "Atualizamos o botão de indicação da Unopar e adicionamos o código 135742 em uma caixa própria com botão de cópia. O 5º semestre agora aparece como “Em Breve” em destaque amarelo. Criamos a seção Certificações com o certificado Promotor de Gestão, Inovação e Tecnologia para Engenharia, emitido pela Unopar com carga horária de 240 horas, e corrigimos o tamanho da seção Experiência Profissional.",
                     "date": "Publicado em: 13/12/2026"
@@ -1899,6 +1904,15 @@ const CURRICULO_DATA = {
         { title: 'Curso APP – Administrativo Pessoal e Profissional', institution: 'Escola de Informática Unisoft', period: 'Set/2014 a Set/2015' },
         { title: 'Curso QIT – Qualificação em Informática e Tecnologia', institution: 'Escola de Informática Unisoft', period: 'Set/2013 a Set/2014' }
     ],
+    certifications: [
+        {
+            title: 'Promotor de Gestão, Inovação e Tecnologia para Engenharia',
+            issuer: 'Unopar',
+            period: '03/02/2025 a 23/05/2025',
+            hours: 'Carga horária: 240 horas',
+            link: 'https://sada.cogna.com.br/documento/7D26A749-D489-46C0-A4A3-379AB3028D6A'
+        }
+    ],
     skills: {
         technical: [
             'Manutenção de hardware e software de computadores',
@@ -1975,7 +1989,7 @@ function splitSkillCards(skillList = []) {
 }
 
 function buildCurriculoPreviewMarkup(data = CURRICULO_DATA) {
-    const { personal, summary, education, experience, skills } = data;
+    const { personal, summary, education, experience, certifications = [], skills } = data;
 
     const contactsMarkup = [
         `E-mail: ${escapeHtml(personal.email)}`,
@@ -1991,6 +2005,16 @@ function buildCurriculoPreviewMarkup(data = CURRICULO_DATA) {
             <div class="cv-meta">${escapeHtml(item.period)}</div>
             <h4>${escapeHtml(item.title)}</h4>
             <p>${escapeHtml(item.institution)}</p>
+        </li>
+    `).join('');
+
+    const certificationsMarkup = certifications.map(item => `
+        <li>
+            <div class="cv-meta">Período: ${escapeHtml(item.period)}</div>
+            <h4>${escapeHtml(item.title)}</h4>
+            <p>Emitida pela ${escapeHtml(item.issuer)}</p>
+            <p><strong>Carga horária:</strong> 240 horas</p>
+            ${item.link ? `<a class="cv-contact-link" data-pdf-link href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">Ver certificado</a>` : ''}
         </li>
     `).join('');
 
@@ -2124,6 +2148,10 @@ function buildCurriculoPreviewMarkup(data = CURRICULO_DATA) {
                     grid-column: 1 / -1;
                     grid-row: 3;
                 }
+                .cv-section:nth-child(5) {
+                    grid-column: 1 / -1;
+                    grid-row: 4;
+                }
                 .cv-section-title {
                     margin: 0 0 14px;
                     font-size: 1.18rem;
@@ -2215,7 +2243,8 @@ function buildCurriculoPreviewMarkup(data = CURRICULO_DATA) {
                     .cv-section:first-child,
                     .cv-section:nth-child(2),
                     .cv-section:nth-child(3),
-                    .cv-section:nth-child(4) {
+                    .cv-section:nth-child(4),
+                    .cv-section:nth-child(5) {
                         grid-column: 1;
                         grid-row: auto;
                     }
@@ -2254,6 +2283,10 @@ function buildCurriculoPreviewMarkup(data = CURRICULO_DATA) {
                     grid-column: 1 / -1;
                     grid-row: 3;
                 }
+                body.pdf-export .cv-section:nth-child(5) {
+                    grid-column: 1 / -1;
+                    grid-row: 4;
+                }
             </style>
         </head>
         <body>
@@ -2282,6 +2315,11 @@ function buildCurriculoPreviewMarkup(data = CURRICULO_DATA) {
                     <section class="cv-section">
                         <h2 class="cv-section-title">Formação acadêmica</h2>
                         <ul class="cv-list">${educationMarkup}</ul>
+                    </section>
+
+                    <section class="cv-section">
+                        <h2 class="cv-section-title">Certificações</h2>
+                        <ul class="cv-list">${certificationsMarkup}</ul>
                     </section>
 
                     <section class="cv-section">

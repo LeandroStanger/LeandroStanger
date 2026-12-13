@@ -765,6 +765,11 @@
       "subtitle": "Dernières nouvelles et articles",
       "items": [
         {
+          "title": "Version V2.14 : certification détaillée dans le CV",
+          "text": "La section Certifications présente désormais complètement le certificat Promoteur de gestion, innovation et technologie pour l’ingénierie. Le CV généré indique l’organisme émetteur, la période et une charge de 240 heures, ainsi que le lien vers le certificat officiel.",
+          "date": "Publié le : 13/12/2026"
+        },
+        {
           "title": "Version V2.13 : parrainage Unopar et nouvelles certifications",
           "text": "Le bouton de parrainage Unopar a été mis à jour avec le code 135742 dans une zone dédiée et un bouton de copie. Le 5e semestre apparaît maintenant comme « Bientôt » dans un badge jaune. Une section Certifications a été ajoutée avec le certificat Promoteur de gestion, innovation et technologie pour l’ingénierie, délivré par Unopar avec 240 heures de formation, et la largeur de l’expérience professionnelle a été corrigée.",
           "date": "Publié le : 13/12/2026"

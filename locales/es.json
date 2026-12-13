@@ -765,6 +765,11 @@
       "subtitle": "Últimas noticias y publicaciones",
       "items": [
         {
+          "title": "Versión V2.14: certificación detallada en el currículo",
+          "text": "La sección Certificaciones ahora describe completamente el certificado Promotor de Gestión, Innovación y Tecnología para Ingeniería. El currículo generado incluye el emisor, el período y una carga horaria de 240 horas, además del enlace al certificado oficial.",
+          "date": "Publicado el: 13/12/2026"
+        },
+        {
           "title": "Versión V2.13: referencias Unopar y nuevas certificaciones",
           "text": "Actualizamos el botón de referencia de Unopar y añadimos el código 135742 en una caja propia con botón para copiar. El 5.º semestre ahora aparece como “Próximamente” con una insignia amarilla destacada. Creamos la sección Certificaciones con el certificado Promotor de Gestión, Innovación y Tecnología para Ingeniería, emitido por Unopar con una carga horaria de 240 horas, y corregimos el tamaño de la sección Experiencia Profesional.",
           "date": "Publicado el: 13/12/2026"
