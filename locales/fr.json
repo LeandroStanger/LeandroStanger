@@ -617,7 +617,7 @@
             "JavaScript"
           ],
           "codeLink": "https://github.com/LeandroStanger/UniversidadeLivre",
-          "demoLink": "https://leandrostanger.github.io/UniversidadeLivre/"
+          "demoLink": "https://universidadelivre.freedev.app/"
         },
         {
           "title": "Projetos Iniciais em SQL",
@@ -764,6 +764,13 @@
       "title": "Flux de mises à jour",
       "subtitle": "Dernières nouvelles et articles",
       "items": [
+        {
+          "title": "Version V2.14.3 : nouvelle adresse pour Universidade Livre",
+          "text": "Universidade Livre a officiellement changé d’adresse. La plateforme est disponible sur https://universidadelivre.freedev.app/ et utilise désormais son propre domaine à la place de l’adresse GitHub Pages précédente.",
+          "date": "Publié le : 19/12/2026",
+          "link": "https://universidadelivre.freedev.app/",
+          "linkText": "Accéder à Universidade Livre"
+        },
         {
           "title": "Version V2.14 : certification détaillée dans le CV",
           "text": "La section Certifications présente désormais complètement le certificat Promoteur de gestion, innovation et technologie pour l’ingénierie. Le CV généré indique l’organisme émetteur, la période et une charge de 240 heures, ainsi que le lien vers le certificat officiel.",

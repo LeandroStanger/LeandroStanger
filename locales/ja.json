@@ -617,7 +617,7 @@
             "JavaScript"
           ],
           "codeLink": "https://github.com/LeandroStanger/UniversidadeLivre",
-          "demoLink": "https://leandrostanger.github.io/UniversidadeLivre/"
+          "demoLink": "https://universidadelivre.freedev.app/"
         },
         {
           "title": "Projetos Iniciais em SQL",
@@ -764,6 +764,13 @@
       "title": "フィード更新",
       "subtitle": "最新ニュースと投稿",
       "items": [
+        {
+          "title": "バージョン V2.14.3：Universidade Livre の新しいアドレス",
+          "text": "Universidade Livre は公式アドレスを変更しました。プラットフォームは https://universidadelivre.freedev.app/ で利用でき、従来の GitHub Pages アドレスに代わって独自ドメインを使用しています。",
+          "date": "公開日: 2026年12月19日",
+          "link": "https://universidadelivre.freedev.app/",
+          "linkText": "Universidade Livre を開く"
+        },
         {
           "title": "バージョン V2.14：履歴書に詳細な認定資格を追加",
           "text": "認定資格セクションに「工学のための経営、イノベーション、テクノロジー推進者」認定資格の詳細を完全に表示しました。生成される履歴書には、発行機関、期間、240時間の学習時間、公式認定資格へのリンクが含まれます。",

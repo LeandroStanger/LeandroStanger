@@ -617,7 +617,7 @@
             "JavaScript"
           ],
           "codeLink": "https://github.com/LeandroStanger/UniversidadeLivre",
-          "demoLink": "https://leandrostanger.github.io/UniversidadeLivre/"
+          "demoLink": "https://universidadelivre.freedev.app/"
         },
         {
           "title": "Projetos Iniciais em SQL",
@@ -764,6 +764,13 @@
       "title": "更新动态",
       "subtitle": "最新消息和帖子",
       "items": [
+        {
+          "title": "V2.14.3 版本：Universidade Livre 新地址",
+          "text": "Universidade Livre 已正式更换地址。平台现可通过 https://universidadelivre.freedev.app/ 访问，并使用自己的域名，不再使用之前的 GitHub Pages 地址。",
+          "date": "发布于：2026年12月19日",
+          "link": "https://universidadelivre.freedev.app/",
+          "linkText": "访问 Universidade Livre"
+        },
         {
           "title": "V2.14 版本：简历中添加详细认证信息",
           "text": "认证版块现已完整介绍工程管理、创新与技术促进者认证。生成的简历包含颁发机构、时间段、240 小时课时以及官方证书链接。",

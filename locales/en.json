@@ -617,7 +617,7 @@
             "JavaScript"
           ],
           "codeLink": "https://github.com/LeandroStanger/UniversidadeLivre",
-          "demoLink": "https://leandrostanger.github.io/UniversidadeLivre/"
+          "demoLink": "https://universidadelivre.freedev.app/"
         },
         {
           "title": "Projetos Iniciais em SQL",
@@ -764,6 +764,13 @@
       "title": "Feed Updates",
       "subtitle": "Latest news and posts",
       "items": [
+        {
+          "title": "Version V2.14.3: Universidade Livre's new address",
+          "text": "Universidade Livre has officially moved to a new address. The platform is available at https://universidadelivre.freedev.app/ and now uses its own domain instead of the previous GitHub Pages address.",
+          "date": "Published on: 12/19/2026",
+          "link": "https://universidadelivre.freedev.app/",
+          "linkText": "Visit Universidade Livre"
+        },
         {
           "title": "Version V2.14: detailed certification in the resume",
           "text": "The Certifications section now fully describes the Management, Innovation and Technology Promoter for Engineering certificate. The generated resume includes the issuer, period and 240-hour workload, as well as the link to the official certificate.",
