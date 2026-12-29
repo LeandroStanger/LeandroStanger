@@ -394,6 +394,17 @@
       },
       "cards": [
         {
+          "title": "YouTube 视频链接提取器",
+          "desc": "用于快速提取和整理 YouTube 视频链接的实用工具。",
+          "tags": [
+            "Python",
+            "YouTube",
+            "Desktop"
+          ],
+          "codeLink": "https://github.com/LeandroStanger/Extrator-de-Links-de-Video-do-YouTube",
+          "downloadLink": "https://github.com/LeandroStanger/Extrator-de-Links-de-Video-do-YouTube/releases"
+        },
+        {
           "title": "Animais no Zoológico 2",
           "desc": "一个用于管理和展示虚拟动物园动物的交互式 Web 应用。",
           "tags": [
@@ -677,7 +688,8 @@
           "codeLink": "https://github.com/LeandroStanger/Projetos-Iniciais-PHP",
           "demoLink": ""
         }
-      ]
+      ],
+      "download": "下载"
     },
     "contato": {
       "number": "05",

@@ -394,6 +394,17 @@
       },
       "cards": [
         {
+          "title": "YouTube 동영상 링크 추출기",
+          "desc": "YouTube 동영상 링크를 간편하게 추출하고 정리하는 도구입니다.",
+          "tags": [
+            "Python",
+            "YouTube",
+            "Desktop"
+          ],
+          "codeLink": "https://github.com/LeandroStanger/Extrator-de-Links-de-Video-do-YouTube",
+          "downloadLink": "https://github.com/LeandroStanger/Extrator-de-Links-de-Video-do-YouTube/releases"
+        },
+        {
           "title": "Animais no Zoológico 2",
           "desc": "가상 동물원의 동물 관리 및 시각화를 위한 인터랙티브 웹 애플리케이션.",
           "tags": [
@@ -677,7 +688,8 @@
           "codeLink": "https://github.com/LeandroStanger/Projetos-Iniciais-PHP",
           "demoLink": ""
         }
-      ]
+      ],
+      "download": "다운로드"
     },
     "contato": {
       "number": "05",

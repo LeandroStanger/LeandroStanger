@@ -1171,7 +1171,7 @@ const Renderer = {
                     "@type": "CreativeWork",
                     "name": project.title,
                     "description": project.desc,
-                    "url": project.demoLink || project.codeLink,
+                    "url": project.downloadLink || project.demoLink || project.codeLink,
                     "keywords": project.tags.join(', ')
                 }
             }))
@@ -1407,6 +1407,7 @@ class ProjectsSearch {
 
         const codeLabel = I18n.t('sections.projetos.code');
         const demoLabel = I18n.t('sections.projetos.demo');
+        const downloadLabel = I18n.t('sections.projetos.download');
 
         this.grid.innerHTML = this.allProjectsData.map(p => {
             const tagsStr = (p.tags || []).map(t => t.toLowerCase()).join(',');
@@ -1419,6 +1420,7 @@ class ProjectsSearch {
                 <div class="projeto-tags">${(p.tags || []).map(t => `<span class="tag">${t}</span>`).join('')}</div>
                 <footer class="projeto-actions">
                     <a href="${p.codeLink || '#'}" target="_blank" rel="noopener noreferrer" class="btn btn-projeto"><i class="fas fa-code"></i> ${codeLabel}</a>
+                    ${p.downloadLink ? `<a href="${p.downloadLink}" target="_blank" rel="noopener noreferrer" class="btn btn-projeto-secundario"><i class="fas fa-download"></i> ${downloadLabel || 'Download'}</a>` : ''}
                     ${p.demoLink ? `<a href="${p.demoLink}" target="_blank" rel="noopener noreferrer" class="btn btn-projeto-secundario"><i class="fas fa-external-link-alt"></i> ${demoLabel}</a>` : ''}
                 </footer>
             </article>

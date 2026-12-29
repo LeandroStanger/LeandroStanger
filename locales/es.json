@@ -394,6 +394,17 @@
       },
       "cards": [
         {
+          "title": "Extractor de enlaces de video de YouTube",
+          "desc": "Herramienta para extraer y organizar enlaces de vídeos de YouTube de forma práctica.",
+          "tags": [
+            "Python",
+            "YouTube",
+            "Desktop"
+          ],
+          "codeLink": "https://github.com/LeandroStanger/Extrator-de-Links-de-Video-do-YouTube",
+          "downloadLink": "https://github.com/LeandroStanger/Extrator-de-Links-de-Video-do-YouTube/releases"
+        },
+        {
           "title": "Animais no Zoológico 2",
           "desc": "Una aplicación web interactiva para la gestión y visualización de animales en un zoológico virtual.",
           "tags": [
@@ -677,7 +688,8 @@
           "codeLink": "https://github.com/LeandroStanger/Projetos-Iniciais-PHP",
           "demoLink": ""
         }
-      ]
+      ],
+      "download": "Descargar"
     },
     "contato": {
       "number": "05",
